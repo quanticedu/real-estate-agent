@@ -1,4 +1,5 @@
 langchain-mcp-adapters
+mcp<2.0.0
 langgraph 
 langchain[openai]
 langchain-community
